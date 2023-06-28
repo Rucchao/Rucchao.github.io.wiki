@@ -25,4 +25,8 @@ Step 5: Index Building
 ```
 bash hybench -t sql -c conf/A2.props -f conf/create_index_A2.sql
 ``` 
+
 Step 6: Run the Benchmark 
+``` 
+bash hybench -t runall -c conf/A2.props -f conf/stmt_A2.toml
+``` 
