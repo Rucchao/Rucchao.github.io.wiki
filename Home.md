@@ -7,3 +7,5 @@ Welcome to the HyBench wiki, it supports to benchmark the following state-of-the
 (A3) Primary Row Store with Distributed In-Memory Column Store.
 
 (A4) Primary Column Store with Delta Row Store.
+
+![Model](https://github.com/Rucchao/Rucchao.github.io/blob/master/architectures.png)
