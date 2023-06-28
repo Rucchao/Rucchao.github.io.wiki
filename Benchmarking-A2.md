@@ -18,7 +18,7 @@ create database hybench_sf1x;
 
 bash hybench -t sql -c conf/A2.props -f conf/ddl_A2.sql
 
-bash hybench -t gendata -c conf/A2.props -f conf/stmt_A2.toml
+[optional] bash hybench -t gendata -c conf/A2.props -f conf/stmt_A2.toml
 
 psql -h localhost -U postgres -d hybench_sf1x -f conf/load_data_A2.sql
 ```
