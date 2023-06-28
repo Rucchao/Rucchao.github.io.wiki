@@ -16,7 +16,7 @@ sudo -u root mysql -c 'create database hybench_sf1x;'
 
 bash hybench -t sql -c conf/A1.props -f conf/ddl_A1.sql
 
-bash hybench -t gendata -c conf/A1.props -f conf/stmt_A1.toml
+[optional] bash hybench -t gendata -c conf/A1.props -f conf/stmt_A1.toml
 
 psql -h localhost -U postgres -d hybench_sf1x -f conf/load_data_A1.sql
 ```
