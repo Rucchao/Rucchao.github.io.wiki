@@ -25,4 +25,7 @@ Step 5: Index Building
 ```
 bash hybench -t sql -c conf/A3.props -f conf/create_index_A3.sql
 ``` 
-Step 6: Run the Benchmark 
+Step 6: Run the Benchmark
+```
+bash hybench -t runall -c conf/pg.props -f conf/stmt_postgres.toml
+```
