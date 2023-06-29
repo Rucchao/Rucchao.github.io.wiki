@@ -1,6 +1,6 @@
-Step 1: Download a representative from [here](https://www.pingcap.com/tidb/).
+Step 1: Install a representative from [here](hhttps://www.oracle.com/database/technologies/oracle21c-linux-downloads.html) or [here](https://docs.oracle.com/en/database/oracle/oracle-database/21/deeck/index.html).
 
-Step 2: Install the database and configure the columnar store following the [instructions](https://docs.pingcap.com/tidb/v5.0/use-tiflash).
+Step 2: Configure the columnar store following the [instructions](https://docs.oracle.com/en/database/oracle/oracle-database/21/inmem/enabling-the-im-column-store.html).
 
 Step 3: Configure the A1.props in the conf folder.
 
