@@ -19,6 +19,8 @@ bash hybench -t sql -c conf/A3.props -f conf/ddl_A3.sql
 [optional] bash hybench -t gendata -c conf/A3.props -f conf/stmt_A3.toml
 
 psql -h localhost -U postgres -d hybench_sf1x -f conf/load_data_A3.sql
+
+bash conf/A3_IMCS [secondary_ip]
 ```
 
 Step 5: Index Building 
