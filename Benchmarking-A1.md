@@ -12,13 +12,21 @@ Step 4: Data Generation and Loading
 ```
 cd HyBench-2023
 
-sudo -u root mysql -c 'create database hybench_sf1x;'
+sqlplus /nolog
+
+connect / as sysdba
+
+create pluggable database hybench_sf1x;
+
+alter pluggable database hybench_sf1x open;
 
 bash hybench -t sql -c conf/A1.props -f conf/ddl_A1.sql
 
 [optional] bash hybench -t gendata -c conf/A1.props -f conf/stmt_A1.toml
 
-psql -h localhost -U postgres -d hybench_sf1x -f conf/load_data_A1.sql
+bash A1_loader
+
+bash hybench -t sql -c conf/A1.props -f conf/A1_IMCS.sql
 ```
 
 Step 5: Index Building 
