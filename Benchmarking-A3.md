@@ -1,6 +1,6 @@
-Step 1: Download a representative from [here](https://www.pingcap.com/tidb/).
+Step 1: Download a representative from [here](https://cloud.google.com/alloydb/docs/omni/install).
 
-Step 2: Install the database and configure the columnar store following the [instructions](https://docs.pingcap.com/tidb/v5.0/use-tiflash).
+Step 2: Install the database and configure the columnar store following the [instructions](https://cloud.google.com/alloydb/docs/columnar-engine/about).
 
 Step 3: Configure the A3.props in the conf folder.
 
