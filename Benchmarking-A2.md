@@ -14,7 +14,7 @@ cd HyBench-2023
 
 mysql -u [username] -p;
 
-create database hybench_sf1x;
+create database hybench_sf1x;\q
 
 bash hybench -t sql -c conf/A2.props -f conf/ddl_A2.sql
 
