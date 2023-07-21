@@ -12,9 +12,7 @@ Step 4: Data Generation and Loading
 ```
 cd HyBench-2023
 
-mysql -u [username] -p;
-
-create database hybench_sf1x;\q
+mysql -u [username] -p -e "create database hybench_sf1x";
 
 bash hybench -t sql -c conf/A2.props -f conf/ddl_A2.sql
 
