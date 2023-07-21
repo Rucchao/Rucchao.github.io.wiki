@@ -16,9 +16,9 @@ mysql -u [username] -p -e "create database hybench_sf1x";
 
 bash hybench -t sql -c conf/A2.props -f conf/ddl_A2.sql
 
-[optional if the data has been generated] bash hybench -t gendata -c conf/A2.props -f conf/stmt_A2.toml
+bash hybench -t gendata -c conf/A2.props -f conf/stmt_A2.toml [notes: optional if the data has been generated] 
 
-[configure the data path] vim conf/load_data_A2.sql
+vim conf/load_data_A2.sql [notes: configure the data path] 
 
 bash hybench -t sql -c conf/A2.props -f conf/load_data_A2.sql
 ```
