@@ -12,7 +12,7 @@ Step 4: Data Generation and Loading
 ```
 cd HyBench-2023
 
-sudo -u postgres psql -c 'create database hybench_sf1x;'
+psql -h localhost -U postgres -c 'create database hybench_sf1x;'
 
 bash hybench -t sql -c conf/A3.props -f conf/ddl_A3.sql
 
