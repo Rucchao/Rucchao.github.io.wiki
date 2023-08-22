@@ -25,7 +25,7 @@ bash hybench -t sql -c conf/A4.props -f conf/load_data_A4.sql
 
 Step 5: Index Building 
 ```
-bash hybench -t sql -c conf/A4.props -f conf/load_data_A4.sql
+bash hybench -t sql -c conf/A4.props -f conf/create_index_A4.sql
 ``` 
 
 Step 6: Run the Benchmark 
