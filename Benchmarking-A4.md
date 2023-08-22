@@ -20,7 +20,7 @@ bash hybench -t sql -c conf/A4.props -f conf/ddl_A4.sql
 
 [optional] bash hybench -t gendata -c conf/A4.props -f conf/stmt_A4.toml
 
-bash hybench -t sql -c conf/A4.props -f conf/ddl_A4.sql
+bash hybench -t sql -c conf/A4.props -f conf/load_data_A4.sql
 ```
 
 Step 5: Index Building 
