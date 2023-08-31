@@ -16,7 +16,7 @@ sqlplus /nolog
 
 connect / as sysdba
 
-create pluggable database hybench_sf1x;
+create pluggable database hybench_sf1x admin user USERNAME identified by USERNAME  ROLES = (dba);
 
 alter pluggable database hybench_sf1x open;
 
